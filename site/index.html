@@ -4,8 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>G1Motion · Distributed Multi-Humanoid Teleoperation and Motion Orchestration</title>
 <meta name="description" content="We built G1Motion at Georgia Tech to bring human demonstrations onto physical humanoids. We demonstrated MOXI-driven stepping and reaching, simultaneous three-G1 PICO teleoperation and synchronized fleet motion.">
-<meta property="og:title" content="G1Motion"><meta property="og:type" content="website">
-<meta property="og:image" content="assets/curated/dance-01.jpg?v=lab-gold">
+<meta property="og:title" content="G1Motion · Distributed Multi-Humanoid Teleoperation and Motion Orchestration"><meta property="og:type" content="website">
+<meta property="og:url" content="https://proximafortuna.github.io/G1Motion-Publication/">
+<meta property="og:description" content="We built G1Motion at Georgia Tech to bring human demonstrations onto physical humanoids. We demonstrated MOXI-driven stepping and reaching, simultaneous three-G1 PICO teleoperation and synchronized fleet motion.">
+<meta property="og:image" content="https://proximafortuna.github.io/G1Motion-Publication/assets/curated/dance-01.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <link rel="stylesheet" href="assets/css/publication.css"><link rel="stylesheet" href="assets/css/terminal-workflows.css"><link rel="stylesheet" href="assets/css/curated.css?v=lab-gold">
 <link rel="stylesheet" href="assets/css/publication-surfaces.css?v=heading-hierarchy">
 <script defer src="assets/js/terminal-workflows.js?v=robot-names"></script><script defer src="assets/js/curated.js?v=publication-cleanup"></script>
@@ -26,7 +29,7 @@
 <p><strong>Mopel Kitele</strong> is a GEM Board Fellow and Master of Science in Robotics student through the School of Electrical and Computer Engineering, Georgia Institute of Technology, USA. Email: <a href="mailto:mopel@gatech.edu">mopel@gatech.edu</a></p>
 <p><strong>Jaehwi Jang</strong> is a Ph.D. student within the Department of Mechanical Engineering, Georgia Institute of Technology, USA. Email: <a href="mailto:jjang318@gatech.edu">jjang318@gatech.edu</a></p>
 </address>
-<div class="publication-links"><a class="report-button" href="assets/documents/G1Motion_Technical_Report.pdf?v=151e9b96c835" target="_blank" rel="noopener noreferrer" aria-label="Read the Technical Report (PDF, opens in a new tab)">
+<div class="publication-links"><a class="report-button" href="assets/documents/G1Motion_Technical_Report.pdf?v=541a9ab04ff2" target="_blank" rel="noopener noreferrer" aria-label="Read the Technical Report (PDF, opens in a new tab)">
 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2.5h10l6 6V21a.5.5 0 0 1-.5.5h-15A.5.5 0 0 1 4 21zM14 3v5.5h5.5"/><path stroke-width="1.15" d="M6.4 17.6v-4.8h1.4c2.1 0 2.1 2.6 0 2.6H6.4m4.4 2.2v-4.8h1c2.7 0 2.7 4.8 0 4.8zm5 0v-4.8h2.2m-2.2 2.3h1.8"/></svg>
 Read the Technical Report
 <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h7v7M13 3 4 12"/></svg>
@@ -83,7 +86,7 @@ Read the Technical Report
 <figure class=""><a href="assets/figures/F11.svg?v=33d67ab96b31"><img loading="lazy" src="assets/figures/F11.svg?v=33d67ab96b31" alt="Clock probes, matching reference content and three recorded controller playback entries for the scheduled trial." width="5760" height="3564"></a><figcaption>All three controllers listed 51 common motions. In the scheduled trial, the agents verified the same 639-frame reference and acknowledged ARM and COMMIT. Each SONIC controller logged playback from frame zero.</figcaption></figure>
 </div></section><section id="resources"><h2>Engineering Contributions</h2>
 <div id="credits"><p class="copy"><strong>Mopel Kitele</strong> developed the MOXI calibration, joint mapping, forecasting and binary streaming bridge to SONIC. He engineered the distributed deployment and synchronization infrastructure, integrated the fleet network and extended the operator software, and conducted the hardware experiments and diagnostic characterization.</p>
-<p class="copy"><strong>Jaehwi Jang</strong> developed the initial fleet dashboard and SONIC controller-management tab, implemented gait selection and hold-to-move controls, and curated and validated the fleet’s shared motion library.</p></div>
+<p class="copy"><strong>Jaehwi Jang</strong> contributed to the development of G1Motion through the design and implementation of the fleet management dashboard, controller management interfaces, gait selection and hold-to-move controls, motion-library curation and validation, and physical humanoid hardware experimentation.</p></div>
 <p class="copy">G1Motion uses Unitree G1 hardware, MOXI Player and its SDK, the PICO teleoperation interface, and NVIDIA SONIC on Jetson Orin NX. Our fleet library includes <a href="https://bones.studio/">Motion Data by Bones Studio</a>. <a href="assets/licenses/ATTRIBUTION.txt">Read the model and motion attributions.</a></p>
 <p class="copy" id="source">The development repository includes the retargeting bridge, fleet management software, scheduler and reference-library validation.</p>
 <p class="copy"><a href="https://github.com/ProximaFortuna/G1motion" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false" style="vertical-align:-.12em"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> View GitHub Repository</a></p></section></main>
