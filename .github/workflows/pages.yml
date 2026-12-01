@@ -1,0 +1,44 @@
+name: Publish G1Motion
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Restore the approved MOXI video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0 --repo "$GITHUB_REPOSITORY" --pattern moxi-reconstruction.mp4 --dir site/assets/kinematics
+          echo 'bf925607cb06ae7562601d208cab546ed890fc6a79aeef9473ceeec611b14417  site/assets/kinematics/moxi-reconstruction.mp4' | sha256sum --check --strict
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+          include-hidden-files: true
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the publication
+        id: deployment
+        uses: actions/deploy-pages@v4

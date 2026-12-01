@@ -1,0 +1,70 @@
+.hero {height:56.25vw;min-height:0;width:100%}
+.hero::before {
+ display:block;inset:0;width:100%;height:100%;aspect-ratio:auto;z-index:-2;transform:none;mask-image:none;
+ background:center / cover url("../curated/dance-01.jpg?v=lab-gold")
+}
+.hero::after {z-index:1;background:linear-gradient(180deg,rgba(10,19,23,.10),rgba(10,19,23,.22) 50%,rgba(10,19,23,.13))}
+.hero-copy {position:relative;z-index:2;transform:translateY(-19%);text-shadow:0 1px 4px #182127,0 3px 25px #182127;pointer-events:none}
+.hero-copy a {pointer-events:auto}
+.hero-stream {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .42s linear}
+.hero-stream.on-air {opacity:1}
+.hero-wide-mark {display:none}
+@media(min-aspect-ratio:21/10) {
+ .hero {height:max(100svh,32vw)}
+ .hero-stream {object-position:center 12%}
+ .hero-wide-mark {display:block;position:absolute;z-index:2;right:1.25%;bottom:2.2222%;width:16.5625%;height:auto;aspect-ratio:212/60;box-sizing:border-box;padding:0 1.25%;object-fit:contain;background:#fff}
+}
+.hero-tools {position:absolute;z-index:3;left:clamp(.8rem,3vw,3rem);bottom:.85rem;display:flex;align-items:center;gap:.55rem;color:white;font:500 .81rem/1.35 var(--sans)}
+.hero-toggle,.hero-category {padding:.48rem .74rem;background:rgba(10,20,26,.76);border-radius:.3rem}
+.hero-toggle {text-decoration:none;color:white;border:1px solid rgba(255,255,255,.76);cursor:pointer;font:inherit}
+.page-nav {display:flex;gap:.5rem 1.7rem;flex-wrap:wrap;justify-content:center;padding:1rem;border-bottom:1px solid var(--line);font:500 .91rem/1.5 var(--sans)}
+.page-nav a {color:var(--ink);text-decoration:none}
+.page-nav a:hover {text-decoration:underline}
+main {max-width:100%;overflow:clip}
+h2 {font-size:clamp(1.75rem,3.3vw,2.8rem);margin-bottom:1.5rem}
+.pillar,.method,.record {margin:clamp(2rem,5vw,4rem) auto 0}
+.pillar h3,.method h3,.record>h3,.subhead {font-size:clamp(1.3rem,2.1vw,1.75rem);text-align:center;text-wrap:balance;margin-bottom:1rem}
+.demo-gallery {max-width:58rem;margin:1.8rem auto 0}
+.demo-gallery figure {max-width:none;margin:0}
+.demo-gallery video {width:100%;height:auto;aspect-ratio:3840/2158;display:block;object-fit:contain;background:#172025;border-radius:.4rem}
+.clip-nav {display:flex;align-items:center;gap:.6rem;margin:1rem auto .4rem}
+.clip-nav>button {flex:none;width:2.5rem;height:2.5rem;background:white;border:1px solid #b4c3c8;color:#203f4a;border-radius:50%;font:1.6rem/1 sans-serif;cursor:pointer}
+.clip-count {min-width:3em;text-align:right;font:500 .83rem/1.4 var(--sans);color:var(--soft);font-variant-numeric:tabular-nums}
+.clip-list {display:flex;min-width:0;gap:.4rem;overflow-x:auto;padding:4px 3px .65rem;scrollbar-color:#9daeb2 transparent}
+.clip-choice {flex:0 0 clamp(7rem,12vw,9rem);padding:.24rem;border-radius:.3rem;border:2px solid transparent;background:#f2f4f4;color:#172b31;font:500 .83rem/1.27 var(--sans);cursor:pointer;text-align:left}
+.clip-choice img {width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#192226;border-radius:.16rem}
+.clip-choice[aria-pressed=true] {border-color:#206476;background:#e4f0f2}
+.panel-title {flex:1;font:600 .91rem/1.3 var(--sans);color:#334e58}
+.lab-slide {max-width:55rem}
+.lab-slide img,.method img {border:1px solid var(--line);border-radius:.3rem}
+.method figure {max-width:63rem}
+.plot-list {max-width:61rem;margin:2.5rem auto 0;display:grid;grid-template-columns:1fr;gap:.8rem}
+.plot-list figure {width:min(100%,54rem);margin:1rem auto}
+.plot-list h3 {text-align:center;margin-bottom:.8rem}
+.record {max-width:54rem}
+#resources .links {margin:1.5rem auto}
+@media(max-width:40rem) {
+ .hero {height:56.25vw}
+ .hero-tools .hero-category {display:none}
+ .hero-copy {align-self:center;padding:0 .7rem .8rem;transform:translateY(-12%)}
+ .hero-copy h1 {font-size:clamp(2.25rem,11.5vw,5rem)}
+ .hero-copy .subtitle {font-size:clamp(.86rem,3.8vw,1.12rem);max-width:38ch;margin:.35rem auto .45rem}
+ .hero-copy .authors {font-size:clamp(.77rem,3.55vw,1rem)}
+ .hero-copy .affiliation {font-size:clamp(.66rem,3.05vw,.82rem)}
+ .hero-tools {left:.55rem;bottom:.45rem;gap:.3rem;max-width:69%}
+ .hero-category,.hero-toggle {font-size:.7rem;padding:.33rem .42rem}
+ .page-nav {gap:.45rem 1rem}
+ .clip-nav {gap:.4rem}
+}
+@media(prefers-reduced-motion:reduce) {.hero-stream {transition:none}}
+.full-stream,.method details {max-width:78ch;margin:1.2rem auto}
+.full-stream {max-width:58rem}
+.full-stream p,.method details p {margin:.65rem 0}
+@media(max-width:650px) {
+ .method picture {display:block;width:min(100%,28rem);margin:auto}
+}
+
+@media(max-width:40rem) and (orientation:portrait) {
+ .hero {height:66vw}
+ .hero-stream {object-position:right center}
+}

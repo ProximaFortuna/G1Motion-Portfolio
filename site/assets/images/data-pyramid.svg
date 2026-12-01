@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="418" viewBox="0 0 756 418" role="img" aria-labelledby="title desc">
+  <title id="title">Relative availability of three robotics data sources</title>
+  <desc id="desc">A downward arrow labeled Data Availability runs from Less to More. The three tiers of a symmetric pyramid, from its narrow top to its wide base, are Real-Robot Teleoperation Data, Simulation Data (Sim), and Egocentric Human Lab Data (Ego).</desc>
+  <rect width="756" height="418" fill="#ffffff"/>
+  <g id="availability" fill="#314c51" font-family="Liberation Sans, Arial, sans-serif" font-size="25" text-anchor="middle">
+    <text x="65" y="49">Less</text>
+    <path d="M 68 66 V 352" fill="none" stroke="#48656a" stroke-width="2.4"/>
+    <path d="M 61 345 L 68 358 L 75 345" fill="none" stroke="#48656a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="translate(49 211) rotate(-90)" font-size="24">Data Availability</text>
+    <text x="66" y="388">More</text>
+  </g>
+  <!-- Both sides are straight lines from the apex (418, 18) to the base at y=394. -->
+  <g id="tiers">
+    <path id="real-robot-tier" d="M 418 18 L 569.3 196 H 266.7 Z" fill="#28686e"/>
+    <path id="simulation-tier" d="M 266.7 196 H 569.3 L 644.1 284 H 191.9 Z" fill="#b2d1ce"/>
+    <path id="egocentric-tier" d="M 191.9 284 H 644.1 L 737.6 394 H 98.4 Z" fill="#e0eae8"/>
+    <path d="M 266.7 196 H 569.3 M 191.9 284 H 644.1" stroke="#ffffff" stroke-width="3" fill="none"/>
+    <path d="M 418 18 L 737.6 394 H 98.4 Z" fill="none" stroke="#749693" stroke-width="1.25" stroke-linejoin="round"/>
+  </g>
+  <g id="tier-labels" fill="#15383c" font-family="Liberation Sans, Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="28">
+    <text x="418" y="121" fill="#ffffff" font-size="25"><tspan x="418">Real-Robot</tspan><tspan x="418" dy="26">Teleoperation</tspan><tspan x="418" dy="26">Data</tspan></text>
+    <text x="418" y="249">Simulation Data (Sim)</text>
+    <text x="418" y="350">Egocentric Human Lab Data (Ego)</text>
+  </g>
+</svg>

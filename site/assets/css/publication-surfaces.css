@@ -1,0 +1,124 @@
+/* Keep the publication's measured text and media columns within full-width sections. */
+.page-nav {background:#f7f5ef;border-bottom:1px solid #d9d4c6}
+.page-nav a {
+  color:#284b58;text-decoration:underline;text-underline-offset:.22em;
+  text-decoration-color:#657b81;transition:color .16s,text-decoration-color .16s;
+}
+.page-nav a:hover {color:#65511f;text-decoration-color:#907539}
+.page-nav a:focus-visible {outline:2px solid #715d2a;outline-offset:4px;border-radius:2px}
+@media (prefers-reduced-motion:reduce) {.page-nav a {transition:none}}
+main > section {
+  --gutter:clamp(1rem,4vw,3rem);
+  max-width:none;
+  padding-inline:max(var(--gutter),calc((100% - 74rem) / 2 + var(--gutter)));
+  padding-block:clamp(2.6rem,5.5vw,5.3rem);
+}
+main > section + section::before {display:none}
+main > section > h2::before {
+  content:"";display:block;width:2.8rem;height:3px;margin:0 auto 1rem;background:#a3874b;
+}
+/* Subsections follow the section title's responsive scale at five eighths. */
+.pillar > h3,.method > h3,.record > h3,.plot-list > .subhead {
+  font-family:var(--sans);
+  font-weight:600;
+  font-size:clamp(1.09375rem,2.0625vw,1.75rem);
+  line-height:1.25;
+  color:#153340;
+  text-align:center;
+}
+.pillar > h3 {color:#b3a369}
+main figcaption,g1-terminal-workflows .tw-caption {
+  font-family:var(--sans);
+  font-size:.9rem;
+  font-weight:400;
+  line-height:1.45;
+}
+g1-terminal-workflows .tw-title {font-size:clamp(.95rem,1.35vw,1.1rem)}
+#motivation {background-color:#f7f5ef}
+.lab-slide img {background:#fff;border-color:#d6d3ca}
+#demonstrations,#resources {
+  background:#17232c;color:#f4f2ec;--ink:#f4f2ec;--soft:#c9d2d6;--link:#f1d998;
+  --line:#536069;--panel:#24343e;
+}
+#demonstrations {background:#19252d}
+#demonstrations .copy,#resources .copy {color:#e1e5e5}
+.pillar + .pillar,.method + .method,.record + .record {
+  border-top:1px solid var(--line);padding-top:clamp(2.2rem,4vw,3.7rem)
+}
+.pillar {max-width:62rem}
+.pillar .panel-title {color:#dce1df}
+.pillar .clip-list {scrollbar-color:#6a777a #19252d}
+.pillar .clip-choice {background:#273741;color:#e8ebea}
+.pillar .clip-choice[aria-pressed=true] {border-color:#ccb67c;background:#3b423e;color:white}
+.pillar .clip-choice:hover,.pillar .clip-nav > button:hover {background:#3d4c52}
+.pillar .clip-nav > button {background:#263640;border-color:#738188;color:white}
+.pillar :focus-visible,#resources :focus-visible {outline-color:#eccd83}
+#methodology {background:#f7f6f1}
+.method figure {border-block:1px solid #34454b;background:#2a3a42;padding:clamp(.6rem,1.7vw,1.35rem)}
+.method figure img {background:white;border:0;border-radius:0}
+.method figcaption {color:#e0e6e5}
+#experiments {
+  background-color:#e9edef;
+  background-image:linear-gradient(90deg,rgba(78,96,107,.035) 1px,transparent 1px);
+  background-size:3rem 100%;
+  border-top:1px solid #c3cccf;
+}
+#experiments .plot-list {padding-top:clamp(1.5rem,3vw,3rem);border-top:1px solid #b9c3c8}
+.plot-list img {background:white}
+#resources {background:#14212b;border-top:3px solid #b7a26b}
+.publication-navigation {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+  gap:.7rem 2.2rem; padding:.9rem 1rem; background:#16232c; border-bottom:1px solid #52616a;
+}
+.author-biographies {
+  flex: 0 0 100%; box-sizing: border-box; display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .6rem 2.5rem; padding: .4rem max(0px,calc((100% - 64rem)/2)) .7rem;
+  font-style: normal; color: #e5e9ea; line-height: 1.55;
+}
+.author-biographies p {margin:0; font-size:1rem}
+.author-biographies strong {color:white}
+.author-biographies a {color:#eed89f; text-underline-offset:.15em}
+@media (max-width: 700px) {
+  .author-biographies {grid-template-columns:1fr; padding-inline:.35rem}
+}
+/* Keep the report action distinct from the section navigation. */
+.publication-links {flex:0 0 100%;text-align:center}
+.report-button {
+  display:inline-flex;gap:.65rem;align-items:center;justify-content:center;min-height:44px;
+  box-sizing:border-box;padding:.65rem 1.05rem;border:1px solid #d6c493;border-radius:.35rem;
+  background:#b3a369;color:#111d25;font:600 1rem/1.3 var(--sans);text-decoration:none;
+  box-shadow:0 2px 5px rgba(0,0,0,.18);transition:background-color .16s,box-shadow .16s,transform .16s;
+}
+.report-button:visited {color:#111d25}
+.report-button:focus-visible {outline:3px solid white;outline-offset:3px}
+@media (hover:hover) {
+  .report-button:hover {background:#d3c28f;color:#111d25;transform:translateY(-2px);box-shadow:0 4px 9px rgba(0,0,0,.25)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .report-button,.report-button:hover {transition:none;transform:none}
+}
+
+/* Outside strokes leave the original figure, axes and video pixels unobstructed. */
+.lab-slide img,.method figure img,.plot-list img,.demo-gallery video {
+  box-shadow:0 0 0 1px var(--frame-edge,#879294),0 3px 10px rgba(18,30,37,.13);
+}
+.method figure,.demo-gallery {--frame-edge:#a6a08e}
+.method figure img,.plot-list img {border-radius:.2rem}
+.clip-choice img {box-shadow:0 0 0 1px #76828a}
+.clip-choice[aria-pressed=true] img {box-shadow:0 0 0 1px #cfba80}
+
+/* Keep the lab mark clear of the controls wherever the video is cropped. */
+.hero-lab-mark {display:none}
+.hero-tools {left:19%}
+@media (min-aspect-ratio:21/10) {
+  .hero-lab-mark {display:block;position:absolute;z-index:2;bottom:2.2222%;left:1.25%;width:16.5625%;height:auto;pointer-events:none}
+}
+@media (max-width:40rem) and (orientation:portrait) {
+  .hero-lab-mark {
+    display:block;position:absolute;z-index:2;bottom:2.2222%;left:0;width:19.43%;
+    height:auto;pointer-events:none;
+  }
+  .hero-tools {left:21%}
+}
+footer {background:#101b23;color:#c7cfd3;border-color:#3a4851}
+footer a {color:#eed89f}

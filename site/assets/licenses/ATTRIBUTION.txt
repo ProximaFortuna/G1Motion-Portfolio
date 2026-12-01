@@ -1,0 +1,25 @@
+Unitree G1 geometry in all five plates
+Copyright (c) 2016–2024 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics"). BSD 3-Clause. See LICENSE-Unitree.txt.
+Source: https://github.com/unitreerobotics/unitree_mujoco/tree/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/g1
+Each robot uses the 29-DoF model's original STL surfaces, group-1 visual mesh placement and specified light/dark color assignments. The studio lights, poses, layout and labels were prepared for this project.
+
+G1 Moves reference in all five plates
+J_Dance0_StepTouch, revision 895d064b2385725e6aabf540461c219afc3e0916. Mitch Chaiet / Experiential Technologies (2026). Upstream credits Mitch Chaiet and Jasmine Coro for dance performances.
+Source: https://huggingface.co/datasets/exptech/g1-moves/blob/895d064b2385725e6aabf540461c219afc3e0916/dance/J_Dance0_StepTouch/retarget/J_Dance0_StepTouch.csv
+Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/
+The project converted the source from 60 Hz to a 50 Hz controller reference, reordered joints and derived link poses via forward kinematics. Static reference frames 856 and 1046 from the padded sequence provide the link positions and orientations. Actor placement is illustrative. The images depict desired reference configurations. The MOXI mapping plate uses the archived geometric reference as a shared joint locator. Its source-side graph represents the vendor’s named model coordinates.
+
+Native diagram text uses Liberation Sans 2. The font redistribution notice accompanies the packed scenes.
+
+Restored reference illustration B07
+The StepTouch reference and upstream credits above also apply to the schematic B07. The project sampled alternating frames 700 through 1098 of the padded reference, rounded link positions and knee angles to five decimals, and projected selected link origins orthographically. The curve and poses represent controller targets. The other recovered system diagrams and statistical plots are project illustrations.
+
+Georgia Tech institutional identity
+The gold extended Georgia Institute of Technology mark is the Institute’s original vector artwork. The web media and posters use mark 184 on page 11 of the June 2026 Licensing and Trademarks logo art sheet, including the official monogram, lettering and registration marks. The institutional marks retain their trademark protections.
+Official artwork: https://licensing.gatech.edu/sites/default/files/2026-06/GeorgiaTech_Logo_Art_Sheet_202606.pdf
+Logo usage: https://brand.gatech.edu/our-look/logos
+Video guidance: https://brand.gatech.edu/our-look/video
+
+LIDAR Lab identity
+The LIDAR Lab wordmark comes from the laboratory's official Georgia Tech website. Its original colors and proportions are preserved.
+Official artwork: https://lab-idar.gatech.edu/wp-content/uploads/2025/04/cropped-Slice-2.png
